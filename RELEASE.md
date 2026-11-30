@@ -1,17 +1,13 @@
-v2026-11-30.2: Fewer basic cards in 1.7; figure labels no longer clipped
-**Retired cards**
+v2026-11-30.3: One more basic card retired in 1.7
+**Retired card**
 
-Chapter **1.7 Right Angled Triangle Trigonometry** no longer includes the three basic cards for sin θ, cos θ and tan θ as ratios of the sides (OPP, ADJ and HYP).
+Chapter **1.7 Right Angled Triangle Trigonometry** no longer includes the basic card on finding an angle of a right-angled triangle when two sides are known.
 
-Importing never deletes cards, so remove these by hand: in Anki, open **Browse**, paste this search, select the cards it finds and delete them.
+Importing never deletes cards, so remove it by hand: in Anki, open **Browse**, paste this search, select the card it finds and delete it.
 
 ```
-ID:1.7-A01 OR ID:1.7-A02 OR ID:1.7-A03
+ID:1.7-B01
 ```
-
-**Figures**
-
-On some phones, labels near the edge of a figure were cut off. Every figure is now sized to fit its labels with room to spare. The wording of the cards has not changed.
 
 **How to update**
 

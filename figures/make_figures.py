@@ -701,6 +701,18 @@ FIGS["1.17-C05"] = svg(310, 152, taxis(M, -PI / 2 - 0.25, 2 * PI + 0.3) + yaxis(
     + lab(M, 2 * PI, 1, "y = cos x", anchor="middle", dy=-10)
     + lab(M, 1.5 * PI, -1, "y = sin x", anchor="middle", acc=True, dy=18))
 
+# 1.17-C07: y = cos(x - c) is y = cos x translated c units right, so its starting maximum moves to x = c
+M = mk2(30, 100, 30, 44)
+c7 = 1.1
+FIGS["1.17-C07"] = svg(290, 168, taxis(M, -0.35, 2 * PI + 0.75) + yaxis(M, -1.35, 2.15)
+    + curve(M, math.cos, 0, 2 * PI, n=120, acc=False, w=1.6) + curve(M, lambda x: math.cos(x - c7), 0, 2 * PI + 0.4, n=120)
+    + line(M(0, 1), M(0, 1.5), dash=True, w=1.0) + line(M(c7, 0), M(c7, 1.5), dash=True, w=1.0)
+    + dot(M(0, 1), 3.2) + acc_dot(M(c7, 1))
+    + arrow(M(0.05, 1.4), M(c7 - 0.03, 1.4)) + lab(M, c7 / 2, 1.4, "c", anchor="middle", acc=True, dy=-6)
+    + vtick(M, c7, "c", acc=True, dx=6)
+    + lab(M, PI, -1, "y = cos x", anchor="middle", dy=18)
+    + lab(M, 2 * PI + 0.4, 1, "y = cos(x − c)", anchor="end", acc=True, dy=-10))
+
 
 # 1.17-D01 / E01: models y = a cos(b(t - c)) + d and y = a sin(b(t - c)) + d, a > 0, with c marked
 def model_axes(M, d, t1):

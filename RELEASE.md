@@ -1,18 +1,24 @@
-v2026-11-26.2: Chapter 2.3 Logarithms
-A new chapter: **2.03 Logarithms**, with 16 cards and a quote card.
+v2026-11-30: New card for finding c in 1.17
+Chapter **1.17 Trigonometric Functions** has one new card in place of three older ones about the horizontal translation c.
 
-**New cards**
+**New card**
 
-- **Definition:** the exponential statement equivalent to log_a b = x; evaluating a logarithm such as log₂(1/√2) by writing the argument as a power of the base.
-- **Laws of logarithms:** the product, quotient and power laws; writing an expression such as 2 log 3 − log 5 + 1 as a single logarithm.
-- **Natural logarithms:** simplifying an expression such as e^(2 ln 5).
-- **Logarithmic equations:** writing an equation such as log A = log b + 2 log c without logarithms; solving equations such as log x + log(x + 1) = log 30, and rejecting solutions that make an argument zero or negative.
-- **Change of base:** log_b a = log_c a / log_c b.
-- **Exponential equations:** solving equations such as 3 × 2^x = 75 and 5^x = 2^(x+3) with logarithms.
-- **Logarithmic functions:** y = log_a x as the inverse of y = a^x; the domain and vertical asymptote of y = p log_a(x − h) + k; finding the inverse of a logarithmic or exponential function.
+- **1.17-C07:** the strategy for finding c in y = a sin(b(x − c)) + d or y = a cos(b(x − c)) + d from a graph. c is a horizontal translation, so find an x-value where the graph does what the basic function does at x = 0: cos x starts at a maximum, and sin x starts on its principal axis, increasing.
 
-No cards were changed or retired, so your other chapters are unaffected.
+**Changed card**
+
+- **1.17-C06:** the explanation now refers to the new card.
+
+**Retired cards**
+
+Three cards that covered the same idea in separate pieces have been retired: finding c in a cosine model, relating c to the time of a maximum in a sine model, and finding c in a sine model.
+
+Importing never deletes cards, so remove these by hand: in Anki, open **Browse**, paste this search, select the cards it finds and delete them.
+
+```
+ID:1.17-D01 OR ID:1.17-D02 OR ID:1.17-E01
+```
 
 **How to update**
 
-Download the deck from the usual link and import it with **Import any deck presets** turned on and the other import options at their defaults. Your review progress is kept, and the new chapter is set to 10 new cards per day.
+Download the deck from the usual link and import it with **Import any deck presets** turned on and the other import options at their defaults. Your review progress on all other cards is kept.

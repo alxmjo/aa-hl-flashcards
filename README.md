@@ -43,7 +43,7 @@ Other apps with "Anki" in their name are not compatible with this deck.
 
 **[Download the latest deck](https://github.com/alxmjo/aa-hl-flashcards/releases/latest/download/IB_Math_AA_HL.apkg)**
 
-Last updated: 30 November 2026 ([see what changed](https://github.com/alxmjo/aa-hl-flashcards/releases/latest))
+Last updated: 17 December 2026 ([see what changed](https://github.com/alxmjo/aa-hl-flashcards/releases/latest))
 
 The link always gives the newest version. Might be worth bookmarking. 
 

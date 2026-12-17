@@ -1,14 +1,19 @@
-v2026-11-30.3: One more basic card retired in 1.7
-**Retired card**
+v2026-12-17: Chapter 2.4 Introduction to Complex Numbers
+**New chapter: 2.04 Introduction to Complex Numbers**
 
-Chapter **1.7 Right Angled Triangle Trigonometry** no longer includes the basic card on finding an angle of a right-angled triangle when two sides are known.
+16 new cards (plus a quote card) covering:
 
-Importing never deletes cards, so remove it by hand: in Anki, open **Browse**, paste this search, select the card it finds and delete it.
+- Real and imaginary parts, and the complex conjugate
+- Writing square roots of negative numbers in terms of i
+- Complex solutions of quadratics with a negative discriminant
+- The sum of two squares factorisation, and factorising quartics into linear factors
+- Multiplying and dividing complex numbers, and simplifying powers of i
+- When the rule √a × √b = √(ab) fails
+- Equating real and imaginary parts, including finding z from z²
+- Properties of complex conjugates, and showing an expression is real or purely imaginary
 
-```
-ID:1.7-B01
-```
+No cards were changed or retired in other chapters.
 
 **How to update**
 
-Download the deck from the usual link and import it with **Import any deck presets** turned on and the other import options at their defaults. Your review progress is kept.
+Download the deck from the usual link and import it with **Import any deck presets** turned on and the other import options at their defaults. The new chapter appears as **IB Math AA HL::2.04 Introduction to Complex Numbers**, set to 10 new cards per day. Your review progress in other chapters is kept.

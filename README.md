@@ -21,6 +21,7 @@ The deck currently covers these textbook chapters. The code gives the book and c
 | 2.1 | Further Trigonometry | 44 |
 | 2.2 | Exponential Functions | 16 |
 | 2.3 | Logarithms | 17 |
+| 2.4 | Introduction to Complex Numbers | 17 |
 
 Each chapter's count includes one quote card.
 

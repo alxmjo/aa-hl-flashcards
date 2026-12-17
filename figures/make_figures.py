@@ -300,7 +300,7 @@ FIGS["1.8-F01"] = svg(280, 180, unit_circle(O, r) + line((O[0] - r - 18, P1[1]),
     + text(O[0] + r + 20, P1[1] - 4, "y = k", anchor="start", italic=True, acc=True, size=12)
     + line(O, P1) + line(O, P2) + dot(P1) + dot(P2)
     + arc(O, 14, 0, a) + angle_label(O, 26, 0, a, "α", italic=True, size=12)
-    + arc(O, 20, 0, 180 - a) + angle_label(O, 50, 0, 180 - a, "π − α", size=12))
+    + arc(O, 20, 0, 180 - a) + angle_label(O, 47, 112, 122, "π − α", size=12))
 
 # 1.8-F02: cos θ = k, solutions α and 2π − α
 O, r, a = P(130, 95), 60, 50; P1, P2 = pt(O, r, a), pt(O, r, -a)
@@ -308,7 +308,7 @@ FIGS["1.8-F02"] = svg(270, 185, unit_circle(O, r) + line((P1[0], O[1] - r - 18),
     + text(P1[0] + 6, O[1] - r - 8, "x = k", anchor="start", italic=True, acc=True, size=12)
     + line(O, P1) + line(O, P2) + dot(P1) + dot(P2)
     + arc(O, 14, 0, a) + angle_label(O, 27, 0, a, "α", italic=True, size=12)
-    + arc(O, 20, 0, 360 - a) + angle_label(O, 40, 0, 360 - a, "2π − α", size=12))
+    + arc(O, 20, 0, 360 - a) + angle_label(O, 38, 220, 230, "2π − α", size=12))
 
 # 1.8-F03: tan θ = k, solutions α and α + π
 O, r, a = P(130, 95), 60, 40; P1, P2 = pt(O, r, a), pt(O, r, 180 + a)

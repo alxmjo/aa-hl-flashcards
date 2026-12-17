@@ -1,19 +1,14 @@
-v2026-12-17: Chapter 2.4 Introduction to Complex Numbers
-**New chapter: 2.04 Introduction to Complex Numbers**
+v2026-12-17.2: Corrected tan card in 1.8
+**Corrected card**
 
-16 new cards (plus a quote card) covering:
+In chapter **1.08 The Unit Circle and Radian Measure**, the card on solving tan θ = k in [0, 2π] has been corrected:
 
-- Real and imaginary parts, and the complex conjugate
-- Writing square roots of negative numbers in terms of i
-- Complex solutions of quadratics with a negative discriminant
-- The sum of two squares factorisation, and factorising quartics into linear factors
-- Multiplying and dividing complex numbers, and simplifying powers of i
-- When the rule √a × √b = √(ab) fails
-- Equating real and imaginary parts, including finding z from z²
-- Properties of complex conjugates, and showing an expression is real or purely imaginary
+- The other solutions are found by adding or subtracting multiples of π (θ = α + nπ), not always by adding π. For example, if α = 4π/3, the other solution is 4π/3 − π = π/3.
+- tan θ = 0 has three solutions in [0, 2π]: 0, π and 2π.
+- The figure's label no longer overlaps the y-axis.
 
-No cards were changed or retired in other chapters.
+The card updates in place, so your review progress is kept.
 
 **How to update**
 
-Download the deck from the usual link and import it with **Import any deck presets** turned on and the other import options at their defaults. The new chapter appears as **IB Math AA HL::2.04 Introduction to Complex Numbers**, set to 10 new cards per day. Your review progress in other chapters is kept.
+Download the deck from the usual link and import it with **Import any deck presets** turned on and the other import options at their defaults.

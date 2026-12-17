@@ -310,11 +310,11 @@ FIGS["1.8-F02"] = svg(270, 185, unit_circle(O, r) + line((P1[0], O[1] - r - 18),
     + arc(O, 14, 0, a) + angle_label(O, 27, 0, a, "α", italic=True, size=12)
     + arc(O, 20, 0, 360 - a) + angle_label(O, 40, 0, 360 - a, "2π − α", size=12))
 
-# 1.8-F03: tan θ = k, solutions α and π + α
+# 1.8-F03: tan θ = k, solutions α and α + π
 O, r, a = P(130, 95), 60, 40; P1, P2 = pt(O, r, a), pt(O, r, 180 + a)
 FIGS["1.8-F03"] = svg(260, 185, unit_circle(O, r) + line(P2, P1, acc=True) + dot(P1) + dot(P2)
     + arc(O, 14, 0, a) + angle_label(O, 27, 0, a, "α", italic=True, size=12)
-    + arc(O, 22, 0, 180 + a) + angle_label(O, 40, 0, 180 + a, "π + α", size=12))
+    + arc(O, 22, 0, 180 + a) + angle_label(O, 42, 90, 180, "α + π", size=12))
 
 # 1.8-G01: gradient of a line is tan θ
 X = P(95, 125); t = 35; m = math.tan(math.radians(t))

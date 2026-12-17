@@ -1,13 +1,13 @@
-v2026-12-17.2: Corrected tan card in 1.8
-**Corrected card**
+v2026-12-17.3: Corrected sin and cos cards in 1.8
+**Corrected cards**
 
-In chapter **1.08 The Unit Circle and Radian Measure**, the card on solving tan θ = k in [0, 2π] has been corrected:
+In chapter **1.08 The Unit Circle and Radian Measure**, the cards on solving sin θ = k and cos θ = k in [0, 2π] have been corrected:
 
-- The other solutions are found by adding or subtracting multiples of π (θ = α + nπ), not always by adding π. For example, if α = 4π/3, the other solution is 4π/3 − π = π/3.
-- tan θ = 0 has three solutions in [0, 2π]: 0, π and 2π.
-- The figure's label no longer overlaps the y-axis.
+- sin θ = k: the other solution is π − α, adding or subtracting 2π if needed to keep it in [0, 2π]. For example, if α = 7π/6, then π − α = −π/6, so the other solution is 11π/6.
+- Both cards now note the special cases: sin θ = ±1 and cos θ = −1 have only one solution, and sin θ = 0 has three (0, π and 2π).
+- The labels in both figures no longer overlap other parts of the figure.
 
-The card updates in place, so your review progress is kept.
+The cards update in place, so your review progress is kept.
 
 **How to update**
 
